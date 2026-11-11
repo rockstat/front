@@ -123,6 +123,8 @@ bus:
     # mixpanel_flutter (android / ios / web), sdk serverURL: https://<host>/flutter
     MPFlutterTransformer:
       - <%= IN_GENERIC %>.flutter.track
+      # web build: short route, `/track/?verbose=1&ip=1&_=` is cut by content blockers
+      - <%= IN_GENERIC %>.flutter.t
       - <%= IN_GENERIC %>.mp_handler.track-flutter
     PHNativeTransformer: 
       - <%= IN_GENERIC %>.posthog.batch
