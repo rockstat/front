@@ -50,7 +50,7 @@
   },
   "dependencies": {
     "@rockstat/rock-me-ts": "file:../rockmets",
-    "@rockstat/web_sdk": "github:rockstat/web-sdk#semver:^5.2",
+    "@rockstat/web_sdk": "file:../web-sdk",
     "content-type": "^1.0.5",
     "cookie": "^0.5.0",
     "eventemitter3": "^5.0.0",
