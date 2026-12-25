@@ -18,6 +18,8 @@ export const HEADER_FORWARDED_FOR = 'X-Forwarded-For';
 
 export const HEADER_REFERER = 'Referer';
 export const HEADER_MY_NAME = 'X-My-Name';
+export const HEADER_STS = 'Strict-Transport-Security';
+export const STS_VALUE = 'max-age=31536000';
 export const HEADER_USER_AGENT = 'User-Agent'
 
 export const RESPONSE_GIF = 'GIF';

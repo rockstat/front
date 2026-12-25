@@ -34,6 +34,8 @@ import {
   HEADER_CONTENT_LENGTH,
   HEADER_LOCATION,
   HEADER_MY_NAME,
+  HEADER_STS,
+  STS_VALUE,
   METHOD_GET,
   METHOD_POST,
   METHOD_OPTIONS,
@@ -185,6 +187,8 @@ export class HttpServer {
   private send(res: ServerResponse, resp: BandResponse, reqTime: number) {
 
     resp.headers.push([HEADER_RESPONSE_TIME, reqTime])
+    // HSTS on every response, including errors (nginx `add_header ... always` analog)
+    resp.headers.push([HEADER_STS, STS_VALUE])
     let raw: Buffer | string = '';
     let contentType: string = CONTENT_TYPE_JSON;
     const { headers, ...rest } = resp;
